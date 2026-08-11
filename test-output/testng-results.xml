@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="13" passed="13" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-08-11T00:18:59 IST" name="Default suite" finished-at="2026-08-11T00:19:10 IST" duration-ms="11011">
+    <groups>
+    </groups>
+    <test started-at="2026-08-11T00:18:59 IST" name="Default test" finished-at="2026-08-11T00:19:10 IST" duration-ms="11011">
+      <class name="runner.TestRunner">
+        <test-method is-config="true" signature="setup()[pri:0, instance:runner.TestRunner@67304a40]" started-at="2026-08-11T00:18:59 IST" name="setup" finished-at="2026-08-11T00:19:00 IST" duration-ms="474" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@67304a40]" started-at="2026-08-11T00:19:00 IST" name="runScenario" data-provider="scenarios" finished-at="2026-08-11T00:19:10 IST" duration-ms="10067" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Patch booking successfully"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Patch Booking"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@67304a40]" started-at="2026-08-11T00:19:00 IST" name="runScenario" data-provider="scenarios" finished-at="2026-08-11T00:19:10 IST" duration-ms="10039" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Delete booking successfully"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Delete Booking"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@67304a40]" started-at="2026-08-11T00:19:00 IST" name="runScenario" data-provider="scenarios" finished-at="2026-08-11T00:19:06 IST" duration-ms="5912" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Get all bookings successfully"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Get Multiple Booking APIs"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@67304a40]" started-at="2026-08-11T00:19:00 IST" name="runScenario" data-provider="scenarios" finished-at="2026-08-11T00:19:06 IST" duration-ms="6558" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Get bookings with invalid booking id"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Get Multiple Booking APIs"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@67304a40]" started-at="2026-08-11T00:19:00 IST" name="runScenario" data-provider="scenarios" finished-at="2026-08-11T00:19:09 IST" duration-ms="8755" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Get booking with valid booking id"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Get Booking"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@67304a40]" started-at="2026-08-11T00:19:00 IST" name="runScenario" data-provider="scenarios" finished-at="2026-08-11T00:19:09 IST" duration-ms="8736" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Delete booking with invalid booking id"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Delete Booking"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@67304a40]" started-at="2026-08-11T00:19:00 IST" name="runScenario" data-provider="scenarios" finished-at="2026-08-11T00:19:06 IST" duration-ms="6183" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Create booking with invalid data"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Create Booking"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@67304a40]" started-at="2026-08-11T00:19:00 IST" name="runScenario" data-provider="scenarios" finished-at="2026-08-11T00:19:07 IST" duration-ms="7466" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Create booking successfully"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Create Booking"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@67304a40]" started-at="2026-08-11T00:19:00 IST" name="runScenario" data-provider="scenarios" finished-at="2026-08-11T00:19:07 IST" duration-ms="7389" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Generate Authentication Token"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Authentication API"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@67304a40]" started-at="2026-08-11T00:19:00 IST" name="runScenario" data-provider="scenarios" finished-at="2026-08-11T00:19:05 IST" duration-ms="5268" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Get booking with invalid booking id"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Get Booking"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@67304a40]" started-at="2026-08-11T00:19:05 IST" name="runScenario" data-provider="scenarios" finished-at="2026-08-11T00:19:08 IST" duration-ms="3413" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Patch booking with invalid booking id"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Patch Booking"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@67304a40]" started-at="2026-08-11T00:19:06 IST" name="runScenario" data-provider="scenarios" finished-at="2026-08-11T00:19:10 IST" duration-ms="4517" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Update booking successfully"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Update Booking"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@67304a40]" started-at="2026-08-11T00:19:06 IST" name="runScenario" data-provider="scenarios" finished-at="2026-08-11T00:19:09 IST" duration-ms="2700" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Update booking with invalid booking id"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Update Booking"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:runner.TestRunner@67304a40]" started-at="2026-08-11T00:19:10 IST" name="tearDown" finished-at="2026-08-11T00:19:10 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- runner.TestRunner -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

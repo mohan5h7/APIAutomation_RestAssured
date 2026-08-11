@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Configuration status="WARN">
+
+    <Appenders>
+
+        <Console name="Console" target="SYSTEM_OUT">
+            <PatternLayout pattern="%d{HH:mm:ss} %-5level %msg%n"/>
+        </Console>
+
+        <File name="File"
+              fileName="logs/APIAutomation.log"
+              append="true">
+            <PatternLayout
+                pattern="%d{yyyy-MM-dd HH:mm:ss} %-5level %msg%n"/>
+        </File>
+
+    </Appenders>
+
+    <Loggers>
+
+        <!-- Disable TestNG Logs -->
+        <Logger name="org.testng" level="OFF" additivity="false"/>
+
+        <!-- Disable Cucumber Logs -->
+        <Logger name="io.cucumber" level="OFF" additivity="false"/>
+
+        <!-- Disable Apache Logs -->
+        <Logger name="org.apache" level="OFF" additivity="false"/>
+
+        <Root level="INFO">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="File"/>
+        </Root>
+
+    </Loggers>
+
+</Configuration>
